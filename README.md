@@ -50,4 +50,3 @@ I wrote the code together with an AI coding assistant. I decided what it should 
 | `settings.example.json` | Example settings: stations, alarm, volume and dimming times |
 
 Fonts, station logos and the Spotify connection service aren't included, because they belong to other people.
-- Bluetooth or wired speaker
