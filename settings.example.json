@@ -1,0 +1,23 @@
+{
+  "alarm_time": "09:00",
+  "alarm_on": true,
+  "alarm_station": "BBC Radio 2",
+  "stations": {
+    "BBC Radio 1": "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000",
+    "BBC Radio 2": "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_two&bitrate=320000",
+    "Radio X": "http://ice-the.musicradio.com/RadioXUKMP3",
+    "Rinse FM": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+    "Classic FM": "http://ice-the.musicradio.com/ClassicFMMP3",
+    "Heart": "http://ice-the.musicradio.com/HeartLondonMP3",
+    "Radio Paradise": "https://stream.radioparadise.com/mp3-192"
+  },
+  "alarm_tone": "ocean.wav",
+  "volume": 66,
+  "night_starts": "18:00",
+  "day_starts": "07:00",
+  "dim_starts": "22:00",
+  "dim_ends": "07:00",
+  "backup_tone": "ocean.wav",
+  "alarm_volume": 85,
+  "brightness": 81
+}

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Music Hub
+Comment=Radio, clock and alarm
+Exec=/home/rufus/music_console/start_hub.sh
+Icon=audio-x-generic
+Terminal=false
+Categories=AudioVideo;
